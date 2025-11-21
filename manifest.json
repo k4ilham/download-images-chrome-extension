@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Download Semua Gambar",
+  "version": "1.0.0",
+  "description": "Mengunduh semua gambar dari halaman web aktif.",
+  "permissions": ["downloads", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Download Gambar", "default_popup": "popup.html" }
+}

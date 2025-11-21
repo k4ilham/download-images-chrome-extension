@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Download Gambar</title>
+<style>
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 12px; }
+button { padding: 8px 12px; font-size: 14px; }
+#status { margin-top: 8px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div style="display:flex; gap:8px; align-items:center; margin-bottom:8px;">
+  <button id="preview">Pratinjau Gambar</button>
+  <button id="startDownload" disabled>Download Terpilih</button>
+  <label style="display:flex; align-items:center; gap:6px;">
+    <input type="checkbox" id="selectAll" checked>
+    Pilih semua
+  </label>
+</div>
+<div id="status"></div>
+<div id="grid" style="margin-top:8px; display:grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap:8px; max-height:360px; overflow:auto;"></div>
+<script src="popup.js"></script>
+</body>
+</html>
